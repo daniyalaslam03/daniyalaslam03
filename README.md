@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**daniyalaslam03/daniyalaslam03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Daniyal 👋
 
-Here are some ideas to get you started:
+**Aspiring Cybersecurity Student | Preparing for Bachelor's Degree Admission in Fall 2027**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm learning cybersecurity through hands-on labs, practical exercises, and personal projects. I'm working toward pursuing a Bachelor's degree in Cybersecurity in Fall 2027.
+
+## 🎯 Currently Learning
+
+- Cybersecurity fundamentals
+- Windows security and event logs
+- Networking fundamentals
+- Linux fundamentals
+
+## 💻 Platforms
+
+- [TryHackMe](https://tryhackme.com/p/daniyal.aslam080)
+- [GitHub](https://github.com/daniyalaslam03)
+
+## 🚀 Goals
+
+- Build practical cybersecurity skills
+- Document my learning journey
+- Develop a cybersecurity portfolio
+- Gain hands-on experience through cybersecurity labs
+- Prepare for my Bachelor's degree in Cybersecurity in Fall 2027
+
+## 📌 Projects
+
+- **YouTube Downloader** – A project built using PowerShell and other supporting tools.
+
+---
+
+*Learning step by step, building practical skills, and documenting the journey.*
